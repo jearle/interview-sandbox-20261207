@@ -1,0 +1,10 @@
+{
+  "name": "Interview Sandbox",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vsliveshare.vsliveshare"
+      ]
+    }
+  }
+}
